@@ -13,6 +13,7 @@ Every algorithm is one class implementing one paper, with the same interface: it
 | polar-to-grid matching | `gate_latlon`, `to_mrms_grid` | 4/3-Earth beam geometry, cell averaging |  | implemented + notebook |
 | model freezing level | `hrrr_freezing_level` | HRRR analysis on AWS (byte-range GRIB2) |  | implemented + notebook |
 | continuous scores | `scores` | bias ratio, RMSE, correlation, MAE |  | implemented + notebook |
+| ISRO radar archive (Cherrapunji, SHAR, TERLS) | `radarwow.core.mosdac_search`, `mosdac_download` | MOSDAC; download needs an account |  | implemented + notebook |
 | hourly gauges, Finland (FMI open data) | `fetch_fmi` | FMI WFS PRA_PT1H_ACC |  | implemented + notebook |
 | 0 C height outside the US | `pressure_level_freezing_level`, `t2m_freezing_level` | Open-Meteo pressure levels; 2 m temperature fallback |  | implemented + notebook |
 | hourly gauges, Colombia (IDEAM open data) | `fetch_ideam` | datos.gov.co s54a-sgyg, 10-min, local time (UTC-5) |  | implemented + notebook |
