@@ -193,10 +193,10 @@ plt.show()
 # ## Takeaways
 # - **First end-to-end result.** From raw KTLX files to hourly rain, with no gauge information, the radar-wow
 #   synthetic estimate is within +6 to +18 % of the gauge-corrected MRMS total in each hour and correlates at
-#   0.77-0.94. MRMS's own radar-only product overestimates more (+10 to +26 %) but correlates better (0.97-0.99),
+#   0.83-0.96. MRMS's own radar-only product overestimates more (+10 to +26 %) but correlates better (0.97-0.99),
 #   partly because the gauge-corrected product is that same field adjusted, and partly because MRMS combines
 #   several radars and corrects for storm motion between scans (our map shows streaks from moving cells).
-# - **Range matters.** Within 100 km the bias is small; at 100-150 km we overestimate by 17-53 %: the beam is
+# - **Range matters.** Within 100 km the bias is small; at 100-150 km we overestimate by 14-53 %: the beam is
 #   1 deg wide and starts to sample the melting layer, whose bright band inflates Z. That is the case for the
 #   next stage, VPR correction (Zhang & Qi 2010). The ML mask itself changes little here because the 0.5 deg beam
 #   centre stays below the ML bottom (2.5 km) out to ~150 km; the contamination comes from the upper part of the beam.

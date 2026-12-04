@@ -186,13 +186,13 @@ plt.show()
 
 # %% [markdown]
 # ## Takeaways
-# - **The drop-size signal is clear.** ZDR rises with Z at K = 0.023 dB/dB on KDAX against 0.053 on KTLX: the
+# - **The drop-size signal is clear.** ZDR rises with Z at K = 0.023 dB/dB on KDAX against 0.054 on KTLX: the
 #   atmospheric river has many small drops. alpha comes out at 0.032 for KDAX and at the continental floor (0.015)
 #   for KTLX, so the method adapts by itself.
 # - **Most of the KDAX underestimate goes away.** Over the open valley the hourly bias rises from 0.50-0.55 to
 #   0.81-0.88 and RMSE falls by 23-34 %; over the whole 150 km disk from 0.46-0.50 to 0.76-0.81 (RMSE -22 to -27 %).
 #   That is closer to the gauge-corrected reference than MRMS radar-only (0.56-0.60 over the disk, 0.64-0.69 open).
-# - **KTLX is unharmed:** bias 0.97-1.10 before, 0.99-1.07 after, RMSE equal or lower.
+# - **KTLX is unharmed:** bias 0.97-1.10 before, 0.98-1.06 after, RMSE equal or lower.
 # - **Pattern agreement over the KDAX disk dips slightly** (correlation 0.73-0.82 -> 0.70-0.81). R(A) is computed ray
 #   by ray, so neighbouring rays can differ (faint spokes in the map). MRMS radar-only still correlates better
 #   (0.83-0.85), helped by several radars.

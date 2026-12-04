@@ -175,14 +175,14 @@ plt.show()
 
 # %% [markdown]
 # ## Takeaways
-# - **Following the motion fixes the streaks.** Storms moved at ~60 km/h, about 6.6 km between scans 6.7 minutes
-#   apart. Holding each scan paints a cell's footprint every 6.6 km; interpolating along the motion gives a smooth
+# - **Following the motion fixes the streaks.** Storms moved at ~66 km/h, about 7.3 km between scans 6.7 minutes
+#   apart. Holding each scan paints a cell's footprint every 7.3 km; interpolating along the motion gives a smooth
 #   swath that looks like the MRMS reference.
 # - **Pattern agreement improves in every hour.** Correlation within 150 km for the synthetic estimate goes from
-#   0.89 / 0.90 / 0.89 / 0.74 to 0.93 / 0.94 / 0.95 / 0.88, and RMSE falls by 22-36 %. The weak last hour of
-#   notebook 01 (synthetic worse than plain Z-R) was mostly streaks: with motion it reaches 0.88.
-# - **Totals barely change**, as they should: moving rain around does not create or remove it (bias 1.01-1.13
-#   holding, 0.99-1.12 following).
+#   0.89 / 0.92 / 0.89 / 0.82 to 0.93 / 0.97 / 0.95 / 0.89, and RMSE falls by 22-38 %. The weak last hour of
+#   notebook 01 (synthetic worse than plain Z-R) was mostly streaks: with motion it reaches 0.89.
+# - **Totals barely change**, as they should: moving rain around does not create or remove it (bias 1.00-1.13
+#   holding, 0.98-1.12 following).
 # - **Still behind MRMS radar-only in pattern** (0.97-0.99). It combines several radars, so each place is seen by
 #   the radar with the lowest beam over it; this is a single radar out to 150 km. Its totals overestimate more
 #   (1.12-1.32).

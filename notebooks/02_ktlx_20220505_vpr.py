@@ -12,7 +12,7 @@
 # %% [markdown]
 # # Brightband VPR correction (Zhang & Qi 2010) on KTLX, 5 May 2022
 #
-# **Question.** Notebook 01 found that our hourly totals overestimate MRMS gauge-corrected rain by 17-53 % at
+# **Question.** Notebook 01 found that our hourly totals overestimate MRMS gauge-corrected rain by 14-53 % at
 # 100-150 km from KTLX, where the 0.5 deg beam starts to sample the melting layer. Does the NMQ/MRMS brightband
 # correction of Zhang & Qi (2010, J. Hydrometeor., doi:10.1175/2010JHM1201.1) remove that?
 #
@@ -223,10 +223,10 @@ plt.show()
 # %% [markdown]
 # ## Takeaways
 # - **The far-range overestimate shrinks in every hour.** At 100-150 km the synthetic estimate's bias falls from
-#   1.22 / 1.17 / 1.53 / 1.22 to 1.17 / 1.15 / 1.32 / 1.06 (07-11 UTC), with correlation unchanged or better
+#   1.22 / 1.14 / 1.53 / 1.22 to 1.17 / 1.13 / 1.32 / 1.06 (07-11 UTC), with correlation unchanged or better
 #   (0.63 -> 0.69 in the last hour). Z-R Marshall-Palmer behaves the same way. Within 100 km nothing changes,
 #   as it should: the beam is below the bright band there.
-# - **Over the whole 150 km disk** the synthetic bias goes from 1.06-1.18 to 1.02-1.14.
+# - **Over the whole 150 km disk** the synthetic bias goes from 1.06-1.18 to 1.01-1.14.
 # - **Half of the far-range excess is left** in the worst hour (09-10 UTC, 1.32). The correction is only applied in
 #   stratiform columns with composite Z >= 30 dBZ (the paper's brightband-affected area), so lighter rain seen
 #   through the bright band is not corrected; and the per-tilt fit is noisy (below).
@@ -234,7 +234,7 @@ plt.show()
 #   VPR mixes height with horizontal rain structure (e.g. the 37 dBZ bump at 1.7 km at 06:29 is most likely a rain feature, not melting).
 #   Fitted peaks range 2.1-4.0 km and some sit at the edge of the search window around the 0 C level (radar-wow's
 #   addition; without it the peak wandered up to 4.3 km); some fitted bottoms are as low as 0.6-1 km, well below
-#   the QVP melting-layer bottom (2.5-2.7 km). 11 of 44 volumes were not corrected (10: no negative slope above the peak; 1: no bottom found).
+#   the QVP melting-layer bottom (2.5-2.7 km). 12 of 44 volumes were not corrected (11: no negative slope above the peak; 1: no bottom found).
 # - **Not tuned on this case.** Tighter priors (the QVP melting layer for the peak and bottom, or fitting all tilts
 #   jointly) are the obvious next step, but must be chosen on other events to avoid fitting the verification case.
 # - **Open:** one radar, one stratiform-with-weak-BB case; ice-region correction above the bright band (Qi et al.
