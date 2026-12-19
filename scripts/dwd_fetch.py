@@ -4,7 +4,9 @@ Usage: python dwd_fetch.py OUTDIR [site ...]   (default sites: ess boo pro fld m
 Fetches every volume sweep file (filter_polarimetric, moments z zdr phidp rhohv kdp v) for the sites, and all
 RADOLAN RW hourly gauge-adjusted files, skipping files already present. Rerun (e.g. daily) to extend the archive.
 """
-import os, re, sys, urllib.request
+import os, re, socket, sys, urllib.request
+
+socket.setdefaulttimeout(120)  # a stalled download fails (and is retried next run) instead of hanging the harvest
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = "https://opendata.dwd.de/weather/radar"

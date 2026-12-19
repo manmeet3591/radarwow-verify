@@ -3,7 +3,9 @@
 Usage: python chmi_fetch.py OUTDIR
 Fetches every volume file of both radars (Brdy, Skalky; moments z zdr phidp rhohv u v w) and the gauge-merged
 hourly MERGE composites, skipping files already present. Rerun to extend the archive."""
-import os, re, sys, urllib.request
+import os, re, socket, sys, urllib.request
+
+socket.setdefaulttimeout(120)  # a stalled download fails (and is retried next run) instead of hanging the harvest
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = "https://opendata.chmi.cz/meteorology/weather/radar"
