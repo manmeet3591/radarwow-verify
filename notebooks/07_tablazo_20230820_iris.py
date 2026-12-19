@@ -135,7 +135,7 @@ plt.show()
 #   elevations; the band comes from the IRIS header (5.33 cm, C band).
 # - **The health check finds a real instrument problem:** median ZDR -2.6 dB in light rain, a calibration offset that
 #   would need fixing before ZDR is used (here it only enters the small differential-attenuation correction).
-# - **The gauges are in local time** (UTC-5): radar-gauge correlation 0.50 with the shift, -0.04 without. The open
+# - **The gauges are in local time** (UTC-5): radar-gauge correlation 0.59 with the shift, -0.01 without. The open
 #   dataset does not say so.
 # - **A mountain-top radar needs a free-atmosphere 0 C level.** The first run took the 0 C prior from the 2 m
 #   temperature of the radar's grid cell (3,419 m, 4-8 C at night): 0 C only 0.6-1.2 km above the antenna, and with no
@@ -150,8 +150,10 @@ plt.show()
 #   median ratio is 1.2-1.6 on KTLX, KDAX and fianj, 18 on Tablazo. Rays above 10x get no attenuation correction and no
 #   R(A) (heavy convective rain, where Marshall-Palmer underestimates, reaches ~5x). On Tablazo 83 % of rays fail; the
 #   bias went from 1.88 to 0.61 and the error fell 43 % (MAE 1.27 -> 0.72 mm). The other radars changed by 0-3 %
-#   (one FMI radar hour by 43 %, improving the Finnish mosaic).
-# - **Still underestimating, and gauges do not help here:** 0.61 of the gauges, correlation 0.58. The beam passes
+#   (one FMI radar hour by 43 %, improving the Finnish mosaic). A sweep-level rule added in December (median ratio
+#   above 3 in light rain flags the whole sweep, found on DWD Essen) takes the rest of Tablazo's phase out: bias 0.48,
+#   MAE 0.68 mm, correlation 0.61.
+# - **Still underestimating, and gauges do not help here:** 0.48 of the gauges, correlation 0.61. The beam passes
 #   ~1 km above valley gauges and misses shallow rain, and partial blockage below 50 % is only corrected with a NEXRAD
 #   rule. Merging with 19 valley gauges makes it worse (leave-one-out), unlike every other case.
 # - **Lesson for IMD's Himalayan radars:** the format and volume assembly are solved; the 0 C level must come from the
